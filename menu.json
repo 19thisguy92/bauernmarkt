@@ -1,13 +1,16 @@
 {
     "restaurant": "Bauernmarkt Wels",
     "url": "http://www.bauernmarkt-wels.at/",
-    "updated": "2026-10-23T14:55:40.218989+02:00",
-    "menu_date": "Freitag, 23. Oktober 2026",
-    "current": true,
+    "updated": "2026-12-16T16:23:41.183172+01:00",
+    "checked_at": "2026-12-16T16:23:41.183172+01:00",
+    "menu_date": "Freitag, 18. Dezember 2026",
+    "valid_on": "2026-12-18",
+    "status": "published",
     "menu": [
-        "Kaspressknödelsuppe",
-        "Gemüseeintopf (vegetarisch)",
-        "Krautwickler mit Erdäpfel",
-        "und Bratensoße"
+        "Bei Daniela gibt's a Fleckerlspeis und",
+        "Krautfleckerl. In der Getränkehütte",
+        "gibt's a Gulasch und vom Grill",
+        "gibt's Bratwürstel mit Sauerkraut",
+        "und Erdäpfelschmarrn"
     ]
 }

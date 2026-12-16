@@ -21,7 +21,10 @@ jobs:
 
       - name: Abhängigkeiten installieren
         run: |
-          pip install requests beautifulsoup4 lxml
+          python -m pip install requests
+
+      - name: Menütests
+        run: python -m unittest -v test_menu
 
       - name: Menü auslesen
         run: python menu.py
@@ -29,4 +32,5 @@ jobs:
       - name: Ergebnis speichern
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
+          file_pattern: menu.json menu.txt
           commit_message: "Automatisches Update Bauernmarkt-Menü"
